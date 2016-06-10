@@ -1,0 +1,1 @@
+No wiki available. Check out our [README](https://github.com/lindegroup/autopkgr/blob/master/README.md) file for lots of useful information.
