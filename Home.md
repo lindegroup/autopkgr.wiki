@@ -7,7 +7,7 @@ AutoPkg is an awesomely powerful tool for automating OS X software packaging and
 To get started with AutoPkgr, download the [latest release](https://github.com/lindegroup/autopkgr/releases/latest). We recommend reading through these pages on our wiki, at minimum:
 
 - [[Initial Setup]]
-- [[Adding Recipes and Repos]]
+- [[Recipes and Repos]]
 - [[Scheduling and Notifications]]
 - The section of Integrations that matches your software distribution tool (e.g. [[Munki]] or [[Jamf Pro]])
 - [[Common Tasks]]
