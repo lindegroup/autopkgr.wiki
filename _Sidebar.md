@@ -2,7 +2,10 @@
 
 - [[AutoPkgr Overview|Home]]
 - [[Initial Setup]]
-- [[Adding Recipes and Repos]]
+- [[Recipes and Repos|Recipes and Repos/index]]
+      - [[Choosing the Best Recipe|Recipes and Repos/best]]
+      - [[Managing Parent Repos|Recipes and Repos/parent]]
+      - [[Overrides and Trust Info|Recipes and Repos/overrides-trust]]
 - [[Scheduling and Notifications]]
 - [[Integrations]]
       - [[AutoPkg]]

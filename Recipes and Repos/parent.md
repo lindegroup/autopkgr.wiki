@@ -1,0 +1,3 @@
+In addition to adding the recipe itself, you'll need to add any repos that contain its parent recipes. The parent recipes are often in the same repo as the recipe itself, but it's not uncommon for a munki recipe to be based on a download recipe in a different repo. In fact, jss recipes are sometimes based on a pkg recipe, which is based on a download recipe, and all three are in different repos. You'll have to follow the chain back.
+
+AutoPkgr visually indicates when you're missing parent recipes by displaying a ⚠️ icon to the right of the recipe in the list. Right-click on the recipe to see the identifier of the parent, which usually gives you a clue as to which repo it belongs to.
