@@ -1,4 +1,4 @@
-![autopkgr_logo.png](img/autopkgr_logo.png)
+![autopkgr_logo](https://github.com/lindegroup/autopkgr/raw/master/doc-images/autopkgr_logo.png)
 
 __AutoPkgr is a free Mac app that makes it easy to install and configure [AutoPkg](https://autopkg.github.io/autopkg/).__
 
