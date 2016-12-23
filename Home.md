@@ -1,3 +1,5 @@
+⚠️ __WARNING: This wiki is still being written and may contain disorganized, inaccurate, and incomplete information for a while longer. Please continue using [the README file](https://github.com/lindegroup/autopkgr/blob/master/README.md) until this wiki is complete.__
+
 ![autopkgr_logo](https://github.com/lindegroup/autopkgr/raw/master/doc-images/autopkgr_logo.png)
 
 __AutoPkgr is a free Mac app that makes it easy to install and configure [AutoPkg](https://autopkg.github.io/autopkg/).__
