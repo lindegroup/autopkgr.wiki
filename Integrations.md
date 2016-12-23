@@ -1,7 +1,7 @@
 AutoPkgr has built-in integration with AutoPkg and Git, of course. Visit one of the pages below to learn about using AutoPkgr to configure settings for those tools:
 
-- [[AutoPkg]]
-- [[Git]]
+- [[AutoPkg Settings]]
+- [[Git Settings]]
 
 AutoPkgr also integrates with these software distribution systems:
 
