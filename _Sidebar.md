@@ -3,6 +3,7 @@
 - [[AutoPkgr Overview|Home]]
 - [[Initial Setup]]
 - [[Recipes and Repos]]
+      - [[Adding Recipes]]
       - [[Choosing the Best Recipe]]
       - [[Managing Parent Repos]]
       - [[Overrides and Trust Info]]

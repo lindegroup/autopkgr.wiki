@@ -20,3 +20,15 @@ If you plan to use AutoPkgr's scheduling and notification features, we recommend
 1.  Click the button to __Install Git__ if it's not already installed.
 
 __NOTE__: AutoPkgr installs the latest release of Git packaged from [timcharper/git_osx_installer](https://github.com/timcharper/git_osx_installer/releases/latest). However, you can instead choose to install a newer version of Git using an alternate method (e.g. [Homebrew](http://brew.sh/)). AutoPkgr will use your pre-installed Git, if one is present.
+
+## Run a test recipe
+
+1. Switch to the __Repos & Recipes__ tab and check the first repo in the list, autopkg/recipes.
+
+1. Right-click on __GoogleChrome.pkg__ and choose __Run This Recipe Only__.
+
+    When the run finishes, you may see an error about "Missing trust info." This is normal, and you can dismiss it for now.
+
+1. Switch to the __Folders & Integration__ tab and click the __Open In Finder__ button corresponding to the AutoPkg Cache folder.
+
+1. Browse into your Google Chrome recipe cache and find the newly created pkg file. Voila!
