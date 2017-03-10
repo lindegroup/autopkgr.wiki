@@ -1,4 +1,4 @@
-⚠️ __WARNING: This wiki is still being written and may contain disorganized, inaccurate, and incomplete information for a while longer. Please continue using [the README file](https://github.com/lindegroup/autopkgr/blob/master/README.md) until this wiki is complete.__
+# ⚠️ **Please read this important [announcement](https://github.com/lindegroup/autopkgr/wiki/AutoPkgr----past,-present,-and-future) about future AutoPkgr development.** ⚠️
 
 ![autopkgr_logo](https://github.com/lindegroup/autopkgr/raw/master/doc-images/autopkgr_logo.png)
 
