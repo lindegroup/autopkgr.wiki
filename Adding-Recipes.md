@@ -28,7 +28,7 @@ Also be sure to add any repos that contain parent recipes. For details, check ou
 
 Don't see a recipe for an app you use? Use [Recipe Robot](https://github.com/homebysix/recipe-robot) or [write one manually](https://github.com/autopkg/autopkg/wiki/Recipe-Format)!
 
-Query autopkg's search-directorys using `defaults read com.github.autopkg RECIPE_SEARCH_DIRS` and put your own, local recipe into one of these search-directorys.
+Query autopkg's search-directories using `defaults read com.github.autopkg RECIPE_SEARCH_DIRS` and put your own, local recipe into one of these search-directories.
 
 Keep in mind there are a handful of AutoPkg recipe repositories that don't live in the AutoPkg organization on GitHub (and therefore don't appear in search results). Here are two of them:
 
