@@ -1,4 +1,4 @@
-# ⚠️ **Please read this important [announcement](https://github.com/lindegroup/autopkgr/wiki/AutoPkgr----past,-present,-and-future) about future AutoPkgr development.** ⚠️
+[![autopkgr_logo](https://github.com/lindegroup/autopkgr/raw/master/doc-images/announcement.png)](https://github.com/lindegroup/autopkgr/wiki/AutoPkgr-1.5)
 
 ![autopkgr_logo](https://github.com/lindegroup/autopkgr/raw/master/doc-images/autopkgr_logo.png)
 
