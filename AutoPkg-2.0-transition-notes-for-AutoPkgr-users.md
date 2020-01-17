@@ -8,7 +8,11 @@
 
 Hello AutoPkgr users,
 
-A major update to the AutoPkg command line tool is just around the corner. AutoPkg 2.0 is due in early February 2020, and when it's released you'll see an amber dot in AutoPkgr indicating the update is available. However, you may want to consider the following before updating.
+A major update to the AutoPkg command line tool is just around the corner. AutoPkg 2.0 is due in early February 2020, and when it's released you'll see an amber dot in AutoPkgr indicating the update is available:
+
+![AutoPkg 2.0 update available](https://raw.githubusercontent.com/lindegroup/autopkgr/autopkg-2.0-doc-image/doc-images/autopkg_2_update_available.png)
+
+However, you may want to consider the following before updating.
 
 AutoPkg 2.0 will run in Python 3 only, and will no longer be compatible with Python 2. This transition should be smooth for most organizations, because the AutoPkg 2.0 release will ship with its own Python 3 framework. All of the core processors and most custom processors in the GitHub autopkg organization have been updated to be compatible with both AutoPkg 1.x (Python 2) and AutoPkg 2.x (Python 3).
 
