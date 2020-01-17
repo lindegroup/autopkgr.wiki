@@ -1,5 +1,3 @@
-# AutoPkg 2.0 transition notes for AutoPkgr users
-
 ---
 ## Overview:
 - AutoPkgr will alert you that AutoPkg 2.0 is available in the next few weeks.
