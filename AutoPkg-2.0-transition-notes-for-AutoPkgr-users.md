@@ -2,7 +2,7 @@
 ## Overview:
 - AutoPkgr will alert you that AutoPkg 2.0 is available in the next few weeks.
 - Do not update your setup to AutoPkg 2.0 if you still use JSSImporter.
-- Other custom processors may also not yet work with JSSImporter.
+- Other custom processors may also not yet work with AutoPkg 2.0.
 - If you update to AutoPkg 2.0 and encounter unresolvable issues, you can simply install [AutoPkg 1.4.1](https://github.com/autopkg/autopkg/releases/tag/v1.4.1) again to get back on track.
 ---
 
