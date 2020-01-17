@@ -10,6 +10,7 @@
 - [[Scheduling and Notifications]]
 - [[Integrations]]
     - [[AutoPkg Settings]]
+    - [[AutoPkg 2.0 transition notes for AutoPkgr users]]
     - [[Git Settings]]
     - [[Munki]]
     - [[Jamf Pro]]
