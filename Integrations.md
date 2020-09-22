@@ -7,6 +7,7 @@ AutoPkgr also integrates with these software distribution systems:
 
 - [[Munki]]
 - [[Jamf Pro]]
+- [[SimpleMDM]]
 - [[HEAT LANrev]]
 - [[MacPatch]]
 - [[FileWave]]
