@@ -2,7 +2,7 @@
 
 First, identify a Mac you'd like to install AutoPkgr on.
 
-AutoPkgr requires Mac OS X 10.8 or higher. If you plan on integrating with Munki, Jamf Pro, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
+AutoPkgr requires macOS 10.13 or higher. If you plan on integrating with Munki, Jamf Pro, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
 
 If you plan to use AutoPkgr's scheduling and notification features, we recommend choosing a Mac that is always on and remotely accessible.
 
