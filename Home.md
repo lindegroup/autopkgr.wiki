@@ -9,7 +9,7 @@ To get started with AutoPkgr, download the [latest release](https://github.com/l
 - [[Initial Setup]]
 - [[Recipes and Repos]]
 - [[Scheduling and Notifications]]
-- [[Integrations]] The section of Integrations that matches your software distribution tool (e.g. [[Munki]] or [[Jamf Pro]])
+- [[Integrations]]: The section of Integrations that matches your software distribution tool (e.g. [[Munki]], [[Jamf Pro]], or [[SimpleMDM]])
 - [[Common Tasks]]
 
 And if you run into issues, check out the [[Troubleshooting]] section.
