@@ -1,20 +1,20 @@
 :bulb: &nbsp; _Note: Requires the [Munki tools](https://www.munki.org/munki/) to be installed on the Mac running AutoPkgr._
 
 ## Installing the SimpleMDM Munki repo plugin
-* Install AutoPkg and Git from the Install tab.
-* Install Munki from the Integrations tab.
-* Install the SimpleMDM plugin from the Integrations tab.
-* If you would like to store the key in the configuration file that was installed with the plugin at `/usr/local/simplemdm/munki-plugin/config.plist`, you can save it with AutoPkgr. Please Note: When saving the key with AutoPkgr, AutoPkgr automatically sets the permissions on this file so that it is restricted to the user account that configured the key. 
-* Select **Configure SimpleMDM plugin**, select **Save key**, enter your SimpleMDM API key into the `SimpleMDM API key` field and select **Save and Close**. 
-* Alternatively, you can edit this file manually. When editing [manually](https://github.com/SimpleMDM/munki-plugin#configuration-file), please ensure the permissions on this file are restricted,  while allowing AutoPkg/AutoPkgr to access the repo plugin. 
-* For more information about the SimpleMDM Munki repo plugin, please review the [README](https://github.com/SimpleMDM/munki-plugin/blob/main/README.md).
+1. Install AutoPkg and Git from the **Install** tab.
+1. Install Munki from the **Integrations** tab.
+1. Install the **SimpleMDM plugin** from the **Integrations** tab.
+1. If you would like to store the key in the configuration file that was installed with the plugin at `/usr/local/simplemdm/munki-plugin/config.plist`, you can save it with AutoPkgr. Please Note: When saving the key with AutoPkgr, AutoPkgr automatically sets the permissions on this file so that it is restricted to the user account that configured the key. 
+1. Select **Configure SimpleMDM plugin**, select **Save key**, enter your SimpleMDM API key into the `SimpleMDM API key` field and select **Save and Close**. 
+1. Alternatively, you can edit this file manually. When editing [manually](https://github.com/SimpleMDM/munki-plugin#configuration-file), please ensure the permissions on this file are restricted,  while allowing AutoPkg/AutoPkgr to access the repo plugin. 
+1. For more information about the SimpleMDM Munki repo plugin, please review the [README](https://github.com/SimpleMDM/munki-plugin/blob/main/README.md).
 
 ## Configuring munkiimport and manifestutil
 Before using either of these tools, they must be configured by running `/usr/local/munki/munkiimport --configure` or `/usr/local/munki/manifestutil --configure`. Keep all settings default except the following:
-* Set repo url to `""` or some other blank value, as it is unused.
-* Set the repo plugin to `SimpleMDMRepo`
+1. Set repo url to `""` or some other blank value, as it is unused.
+1. Set the repo plugin to `SimpleMDMRepo`
 
-Configuring AutoPkg
+## Configuring AutoPkg
 Before using AutoPkg or AutoPkgr, you must configure the `MUNKI_REPO` key in the AutoPkg preferences by running `defaults write com.github.autopkg MUNKI_REPO ""`. Keep all settings default except the following:
 Set repo url to `""` or some other blank value, as it is unused.
 
@@ -37,6 +37,6 @@ For scheduled recipe runs with AutoPkgr, it is recommended to add the keys to yo
 MakeCatalogs is a special recipe that rebuilds your Munki catalogs after any items are imported. Running MakeCatalogs.munki is not necessary with SimpleMDM.
 
 Attention Munki Users: In order to eliminate confusion, AutoPkgr will no longer automatically add the MakeCatalogs.munki recipe to the end of your recipe list. If you would like to add it, you should create an override of the MakeCatalogs.munki recipe and add it to your recipe list. Since the introduction of recipe trust information in AutoPkg 1.0, we recommend that you create an override of MakeCatalogs.munki, instead of running the recipe itself. To do this, follow these steps:
-* Filter the recipe list for `MakeCatalogs`.
-* Right-click on the recipe shown, and choose **Create Override**.
-* Make sure to check the box to include the `MakeCatalogs.munki` in your schedule. It will no longer be included automatically.
+1. Filter the recipe list for `MakeCatalogs`.
+1. Right-click on the recipe shown, and choose **Create Override**.
+1. Make sure to check the box to include the `MakeCatalogs.munki` in your schedule. It will no longer be included automatically.
