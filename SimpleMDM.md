@@ -3,7 +3,7 @@
 * Install Munki from the Integrations tab.
 * Install the SimpleMDM plugin from the Integrations tab.
 * If you would like to store the key in the configuration file that was installed with the plugin at `/usr/local/simplemdm/munki-plugin/config.plist`, you can save it with AutoPkgr. Please Note: When saving the key with AutoPkgr, AutoPkgr automatically sets the permissions on this file so that it is restricted to the user account that configured the key. 
-* Select **Configure SimpleMDM plugin**, select **Save key**, enter your SimpleMDM API key into the SimpleMDM API key field and select **Save and Close**. 
+* Select **Configure SimpleMDM plugin**, select **Save key**, enter your SimpleMDM API key into the `SimpleMDM API key` field and select **Save and Close**. 
 * Alternatively, you can edit this file manually. When editing [manually](https://github.com/SimpleMDM/munki-plugin#configuration-file), please ensure the permissions on this file are restricted,  while allowing AutoPkg/AutoPkgr to access the repo plugin. 
 * For more information about the SimpleMDM Munki repo plugin, please review the [README](https://github.com/SimpleMDM/munki-plugin/blob/main/README.md).
 
