@@ -35,6 +35,6 @@ For scheduled recipe runs with AutoPkgr, it is recommended to add the keys to yo
 MakeCatalogs is a special recipe that rebuilds your Munki catalogs after any items are imported. Running MakeCatalogs.munki is not necessary with SimpleMDM.
 
 Attention Munki Users: In order to eliminate confusion, AutoPkgr will no longer automatically add the MakeCatalogs.munki recipe to the end of your recipe list. If you would like to add it, you should create an override of the MakeCatalogs.munki recipe and add it to your recipe list. Since the introduction of recipe trust information in AutoPkg 1.0, we recommend that you create an override of MakeCatalogs.munki, instead of running the recipe itself. To do this, follow these steps:
-* Filter the recipe list for MakeCatalogs.
-* Right-click on the recipe shown, and choose Create Override.
-* Make sure to check the box to include the MakeCatalogs.munki in your schedule. It will no longer be included automatically.
+* Filter the recipe list for `MakeCatalogs`.
+* Right-click on the recipe shown, and choose **Create Override**.
+* Make sure to check the box to include the `MakeCatalogs.munki` in your schedule. It will no longer be included automatically.
