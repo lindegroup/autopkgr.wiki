@@ -17,6 +17,7 @@
     - [[HEAT LANrev]]
     - [[MacPatch]]
     - [[FileWave]]
+    - [[SimpleMDM]]
     - [[VirusTotalAnalyzer]]
 - [[Common Tasks]]
 - [[Troubleshooting]]
