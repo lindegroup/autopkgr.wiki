@@ -18,12 +18,12 @@ Set repo url to `""` or some other blank value, as it is unused.
 
 ## Using AutoPkg Recipe Overrides with AutoPkgr + SimpleMDM
 Any .munki recipe is supported. You can use a text editor to add the following keys to your .munki recipe overrides for ease of use and automated runs to SimpleMDM. Be sure to include extract_icon if you’d like the icon uploaded to SimpleMDM, where available. This allows you to use AutoPkgr to schedule recipe runs with greater ease of use in the **Schedule** tab, or run recipe overrides by selecting **Run Recipes** or **Run Selected Recipe Only**.
-        `<key>MUNKI_REPO</key>`
-	`<string>""</string>`
-	`<key>MUNKI_REPO_PLUGIN</key>`
-	`<string>SimpleMDMRepo</string>`
-	`<key>extract_icon</key>`
-	`<true/>`
+*  `<key>MUNKI_REPO</key>`
+* 	`<string>""</string>`
+* 	`<key>MUNKI_REPO_PLUGIN</key>`
+* 	`<string>SimpleMDMRepo</string>`
+* 	`<key>extract_icon</key>`
+* 	`<true/>`
 
 ## Using AutoPkg with SimpleMDM
 Alternatively, you can run a recipe override of your favorite recipe via the autopkg command line tool, e.g. GoogleChrome.munki recipe. Please Note: Running MakeCatalogs.munki is not necessary. See “Using Makecatalogs” below for more information.
