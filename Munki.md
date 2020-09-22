@@ -2,7 +2,7 @@
 
 To configure AutoPkgr to add updates directly into your Munki repository, follow these steps:
 
-1. Click on the __Integration__ tab.
+1. Click on the __Integrations__ tab.
 1. If Munki tools are not already installed, click on the __Install Munki tools__ button. Enter your password if prompted.
 1. Click on the __Configure Munki tools...__ button, click __Choose__, and browse to your munki_repo (which can be on a mounted volume).
 
