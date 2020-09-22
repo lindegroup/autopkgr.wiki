@@ -1,4 +1,4 @@
-## # Installing the SimpleMDM Munki repo plugin
+## Installing the SimpleMDM Munki repo plugin
 * Install AutoPkg and Git from the Install tab.
 * Install Munki from the Integrations tab.
 * Install the SimpleMDM plugin from the Integrations tab.
