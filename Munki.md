@@ -2,7 +2,7 @@
 
 To configure AutoPkgr to add updates directly into your Munki repository, follow these steps:
 
-1. Click on the __Folders & Integration__ tab.
+1. Click on the __Integration__ tab.
 1. If Munki tools are not already installed, click on the __Install Munki tools__ button. Enter your password if prompted.
 1. Click on the __Configure Munki tools...__ button, click __Choose__, and browse to your munki_repo (which can be on a mounted volume).
 
@@ -12,7 +12,7 @@ To configure AutoPkgr to add updates directly into your Munki repository, follow
 
 You'll also want to make sure you have `.munki` recipes selected for each app you want to import. Once the new versions of apps appear in your Munki repo, you can add them to the appropriate catalogs and manifests to deploy them.
 
-When you select any `.munki` recipes selected, AutoPkgr will automatically add MakeCatalogs.munki to the end of your recipe list. MakeCatalogs is a special recipe that rebuilds your Munki catalogs after any items are imported.
+Once you have your `.munki` recipes selected, make sure to add MakeCatalogs.munki to your recipe list. MakeCatalogs is a special recipe that rebuilds your Munki catalogs after any items are imported.
 
 Since the introduction of [recipe trust information](https://github.com/autopkg/autopkg/wiki/Autopkg-and-recipe-parent-trust-info) in AutoPkg 1.0, we recommend that you create an override of MakeCatalogs instead of running the recipe itself. To do this, follow these steps:
 
@@ -21,4 +21,4 @@ Since the introduction of [recipe trust information](https://github.com/autopkg/
 
     ![MakeCatalogs Override](https://github.com/lindegroup/autopkgr/raw/master/doc-images/makecatalogs_override.png)
 
-That's it! You only need to create that override once. And you do _not_ need to check the box to include MakeCatalogs.munki in your schedule. It will be included automatically.
+1. That's it! You only need to create that override once. Make sure to check the box to include the `MakeCatalogs.munki` in your schedule. It will no longer be included automatically.
