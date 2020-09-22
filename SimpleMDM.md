@@ -1,4 +1,4 @@
-:bulb: &nbsp; _Note: Requires the [Munki tools](https://www.munki.org/munki/) to be installed on the Mac running AutoPkgr._
+:bulb: &nbsp; _Note: Requires the [Munki tools](https://github.com/munki/munki) to be installed on the Mac running AutoPkgr._
 
 ## Installing the SimpleMDM Munki repo plugin
 1. Install AutoPkg and Git from the **Install** tab.
