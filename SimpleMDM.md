@@ -16,7 +16,7 @@ Before using either of these tools, they must be configured by running `/usr/lo
 
 ## Configuring AutoPkg
 Before using AutoPkg or AutoPkgr, you must configure the `MUNKI_REPO` key in the AutoPkg preferences by running `defaults write com.github.autopkg MUNKI_REPO ""`. Keep all settings default except the following:
-Set repo url to `""` or some other blank value, as it is unused.
+* Set repo url to `""` or some other blank value, as it is unused.
 
 ## Using AutoPkg Recipe Overrides with AutoPkgr + SimpleMDM
 Any .munki recipe is supported. You can use a text editor to add the following keys to your .munki recipe overrides for ease of use and automated runs to SimpleMDM. Be sure to include extract_icon if you’d like the icon uploaded to SimpleMDM, where available. This allows you to use AutoPkgr to schedule recipe runs with greater ease of use in the **Schedule** tab, or run recipe overrides by selecting **Run Recipes** or **Run Selected Recipe Only**.
@@ -30,6 +30,7 @@ Any .munki recipe is supported. You can use a text editor to add the following
 ## Using AutoPkg with SimpleMDM
 Alternatively, you can run a recipe override of your favorite recipe via the autopkg command line tool, e.g. GoogleChrome.munki recipe. Please Note: Running MakeCatalogs.munki is not necessary. See “Using Makecatalogs” below for more information.
 `/usr/local/bin/autopkg run -v GoogleChrome-override.munki`
+
 For scheduled recipe runs with AutoPkgr, it is recommended to add the keys to your recipe overrides. However, if you choose not to add the suggested keys to your override, you can still run them manually via AutoPkg with the following keys:
 `/usr/local/bin/autopkg run -v GoogleChrome-override.munki -k MUNKI_REPO_PLUGIN="SimpleMDMRepo" -k MUNKI_REPO="" -k extract_icon=True`
 
