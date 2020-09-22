@@ -1,8 +1,6 @@
 ## Requirements
 
-First, identify a Mac you'd like to install AutoPkgr on.
-
-AutoPkgr requires macOS 10.13 or higher. If you plan on integrating with Munki, Jamf Pro, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
+AutoPkgr requires macOS 10.13 or higher. If you plan on integrating with Munki, Jamf Pro, SimpleMDM, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
 
 If you plan to use AutoPkgr's scheduling and notification features, we recommend choosing a Mac that is always on and remotely accessible.
 
@@ -29,6 +27,6 @@ __NOTE__: AutoPkgr installs the latest release of Git packaged from [timcharper/
 
     When the run finishes, you may see an error about "Missing trust info." This is normal, and you can dismiss it for now.
 
-1. Switch to the __Folders & Integration__ tab and click the __Open In Finder__ button corresponding to the AutoPkg Cache folder.
+1. Switch to the __Integration__ tab and click the __Open In Finder__ button corresponding to the AutoPkg Cache folder.
 
 1. Browse into your Google Chrome recipe cache and find the newly created pkg file. Voila!
