@@ -21,4 +21,4 @@ Since the introduction of [recipe trust information](https://github.com/autopkg/
 
     ![MakeCatalogs Override](https://github.com/lindegroup/autopkgr/raw/master/doc-images/makecatalogs_override.png)
 
-1. That's it! You only need to create that override once. Make sure to check the box to include the `MakeCatalogs.munki` in your schedule. It will no longer be included automatically.
+1. That's it! You only need to create that override once. AutoPkgr will automatically add the MakeCatalogs.munki recipe to the end of your recipe list and keep it there. You do not have to check the box to include the MakeCatalogs.munki in your schedule. It will be included automatically.
