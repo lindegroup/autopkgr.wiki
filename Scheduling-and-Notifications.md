@@ -16,7 +16,7 @@ In order for AutoPkg runs to happen automatically, use AutoPkgr to set a schedul
 
 1.  Configure email, Slack, or HipChat notifications as desired.
 
-__NOTE__: Don't forget to check Enable Mac OS X notifications too. These pop-ups are often handy for troubleshooting.
+__NOTE__: Don't forget to check Enable macOS notifications too. These pop-ups are often handy for troubleshooting.
 
 <!-- Go into detail on each type of notification. -->
 
