@@ -2,7 +2,7 @@ To use recipes, you must add the repo that contains each recipe, plus any repos 
 
 ## Searching for recipes
 
-1. In the __Recipes & Repos__ tab, enter the name of the app into the "Search for a recipe on GitHub" field, and click __Search__.
+1. In the __Repos & Recipes__ tab, enter the name of the app into the "Search for a recipe on GitHub" field, and click __Search__.
 
     ![Search for a Recipe](https://github.com/lindegroup/autopkgr/raw/master/doc-images/recipe_search1.png)
 
