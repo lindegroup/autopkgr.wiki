@@ -2,6 +2,7 @@
 
 - [[AutoPkgr Overview|Home]]
 - [[Initial Setup]]
+    - [[Features]]
 - [[Recipes and Repos]]
     - [[Adding Recipes]]
     - [[Choosing the Best Recipe]]
