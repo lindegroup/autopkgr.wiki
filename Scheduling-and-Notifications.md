@@ -14,7 +14,7 @@ In order for AutoPkg runs to happen automatically, use AutoPkgr to set a schedul
 
     ![Notifications](https://github.com/lindegroup/autopkgr/raw/master/doc-images/config_tab4.png)
 
-1.  Configure email, Slack, or HipChat notifications as desired.
+1.  Configure email, Slack, Teams, Google Chat, or HipChat notifications as desired.
 
 __NOTE__: Don't forget to check Enable macOS notifications too. These pop-ups are often handy for troubleshooting.
 
