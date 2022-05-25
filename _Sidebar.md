@@ -3,6 +3,7 @@
 - [[AutoPkgr Overview|Home]]
 - [[Initial Setup]]
     - [[Features]]
+    - [[Basic usage]]
 - [[Recipes and Repos]]
     - [[Adding Recipes]]
     - [[Choosing the Best Recipe]]
