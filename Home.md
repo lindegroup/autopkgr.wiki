@@ -15,3 +15,5 @@ To get started with AutoPkgr, download the [latest release](https://github.com/l
 And if you run into issues, check out the [[Troubleshooting]] section.
 
 Thanks for using AutoPkgr!
+
+Please read this [announcement](https://github.com/lindegroup/autopkgr/wiki/AutoPkgr-1.5) about the future of AutoPkgr development.
