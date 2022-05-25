@@ -11,6 +11,12 @@ In AutoPkgr, we've tried to simplify the process of creating and editing AutoPkg
 
 If you wish to edit the override later, right-click the override in the recipe list and choose __Open Recipe Override__. The override will open using your preferred text editor.
 
-To select which text editor to use when editing overrides, go to __Folders & Integration > Configure AutoPkg > Recipe/Override Editor__.
+To select which text editor to use when editing overrides, go to __Integrations > Configure AutoPkg > Recipe/Override Editor__.
 
-When you update recipe repos, you'll also need to update the trust information in some recipe overrides. AutoPkgr does not currently provide a way to add or update trust information, so we recommend manually using the `update-trust-info` verb in AutoPkg 1.0.0+ for that purpose. [You can read more about recipe trust information on the AutoPkg wiki](https://github.com/autopkg/autopkg/wiki/Autopkg-and-recipe-parent-trust-info).
+When you update recipe repos, you'll also need to update the trust information in some recipe overrides. AutoPkgr now provides a way to add trust information to existing recipe overrides, however, we still recommend manually using the `update-trust-info` verb in AutoPkg 1.0+ for that purpose. Please note that this should only be done after inspecting the changes to the parent recipe. [You can read more about recipe trust information on the AutoPkg wiki](https://github.com/autopkg/autopkg/wiki/Autopkg-and-recipe-parent-trust-info).
+
+Recipe overrides allow you to tailor recipes' input variables to your organization's needs. __For production use, it's generally recommended to include recipe overrides instead of actual recipes.__
+
+We've tried to simplify the process of creating and editing AutoPkg recipe overrides. Just right-click on a recipe in the list, and you'll see options for creating an override or editing an existing override.
+
+
