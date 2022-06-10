@@ -16,6 +16,7 @@
     - [[Git Settings]]
     - [[Munki]]
     - [[Jamf Pro]]
+    - [[JSSImporter (deprecated)]]
     - [[SimpleMDM]]
     - [[VirusTotalAnalyzer]]
     - [[FileWave]]
