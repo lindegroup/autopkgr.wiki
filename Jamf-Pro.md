@@ -1,4 +1,4 @@
-To configure AutoPkgr to create Self Service policies in Jamf Pro for new app updates, follow these steps:
+To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/grahampugh/jamf-upload), follow these steps:
 
 1. Create a static computer group in Jamf Pro called __Testing__. Add one or more test computers to the group.
 1. Create an account in Jamf Pro with __Create__, __Read__, and __Update__ access to the following objects:
@@ -21,7 +21,7 @@ To configure AutoPkgr to create Self Service policies in Jamf Pro for new app up
 1. Click __Save and Close__.
 You'll also want to make sure you have a few `.jamf` recipes selected. AutoPkgr will automatically add the "official" [grahampugh-recipes](https://github.com/autopkg/grahampugh-recipes) repo so you'll have a few to choose from right away.
 
-When a `.jamf` recipe runs, the package is uploaded to your distribution points. Due to the fact that JamfUploader is so modular, a `.jamf` recipe may also do many other things such as update or create a Category, Dock Item, Computer Extension Attribute, Patch Management Software Title (update only), Patch Policy, Script, Smart Computer Group, Static Computer Group, and much more!
+When a `.jamf` recipe runs, the package is uploaded to your distribution points. Due to the fact that JamfUploader is so modular, a `.jamf` recipe _may also do many other things_ such as update or create a Category, Dock Item, Computer Extension Attribute, Patch Management Software Title (update only), Patch Policy, Script, Smart Computer Group, Static Computer Group, and much more! The functionality depends entirely on the recipe you use, and which JamfUploader processors the recipe contains. 
 
 For more information about JamfUploader processors, please review the [JamfUploader Wiki](https://github.com/grahampugh/jamf-upload/wiki).
 
