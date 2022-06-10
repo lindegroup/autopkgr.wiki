@@ -14,7 +14,7 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
     - __Smart Computer Groups__
     - __Static Computer Groups__
 1. Open AutoPkgr and go to the __Integrations__ tab.
-1. Click the __Install JamfUploader__ button. Enter your password if prompted.
+1. Click the __Install JamfUploader__ button. 
 1. Click on __Configure JamfUploader__.
 1. Enter your Jamf Pro URL, API username, and API password. Then click __Connect__.
 1. For Jamf Cloud, add the CDP distribution point. If using a local distribution point, enter the read/write password for each distribution point.
