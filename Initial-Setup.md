@@ -9,12 +9,13 @@ If you plan to use AutoPkgr's scheduling and notification features, we recommend
 1. Download the [latest release of AutoPkgr](https://github.com/lindegroup/autopkgr/releases/latest).
 1. Drag the AutoPkgr app to your Applications folder, and launch it.
 
-## Using AutoPkgr to install AutoPkg and Git
+## Using AutoPkgr to install Git and update AutoPkg
 
 1.  Launch the AutoPkgr app.
 1.  On first launch, you'll see the configuration window:
     ![Install](https://github.com/lindegroup/autopkgr/raw/master/doc-images/config_tab1.png)
-1.  Click the button to __Install AutoPkg__ if it's not already installed.
+    If you see a blank window instead, you must manually install AutoPkg. Download the latest installer from the [AutoPkg releases page](https://github.com/autopkg/autopkg/releases) and install the package.
+1.  Click the button to __Update AutoPkg__ if the current version is not already installed.
 1.  Click the button to __Install Git__ if it's not already installed.
 
 __NOTE__: AutoPkgr installs the latest release of Git packaged from [timcharper/git_osx_installer](https://github.com/timcharper/git_osx_installer/releases/latest). However, you can instead choose to install a newer version of Git using an alternate method (e.g. [Homebrew](http://brew.sh/)). AutoPkgr will use your pre-installed Git, if one is present.
