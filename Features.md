@@ -2,7 +2,7 @@
 
 AutoPkgr makes these tasks a piece of cake:
 
-- Installation of AutoPkg itself.
+- Updating of AutoPkg itself.
 - Installation of Git, which AutoPkg uses.
 - Discovery of and subscription to the repositories and recipes you need.
 - Automatic scheduled checks of the recipes you choose.
