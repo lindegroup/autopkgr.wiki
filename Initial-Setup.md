@@ -2,6 +2,8 @@
 
 AutoPkgr requires macOS 10.13 or higher. If you plan on integrating with Munki, Jamf Pro, SimpleMDM, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
 
+AutoPkgr on macOS 12.3+ also requires AutoPkg to be installed first. You can get the latest AutoPkg release [here](https://github.com/autopkg/autopkg/releases/latest).
+
 If you plan to use AutoPkgr's scheduling and notification features, we recommend choosing a Mac that is always on and remotely accessible.
 
 ## Installing AutoPkgr
