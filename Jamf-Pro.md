@@ -16,7 +16,7 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
 1. Open AutoPkgr and go to the __Integrations__ tab.
 1. Click the __Install JamfUploader__ button. 
 1. Click on __Configure JamfUploader__.
-1. Enter your Jamf Pro URL, API username, and API password.
+1. Enter your Jamf Pro URL, API username, and API password. Do not click __Connect__, this is deprecated and no longer required. 
 1. For Jamf Cloud, add the CDP distribution point. If using a local distribution point, enter the read/write password for each distribution point.
 1. Click __Save and Close__.
 You'll also want to make sure you have a few `.jamf` recipes selected. AutoPkgr will automatically add the "official" [grahampugh-recipes](https://github.com/autopkg/grahampugh-recipes) repo so you'll have a few to choose from right away.
