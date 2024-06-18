@@ -2,6 +2,7 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
 
 1. Create a static computer group in Jamf Pro called __Testing__. Add one or more test computers to the group.
 1. Create an account in Jamf Pro with __Create__, __Read__, and __Update__ access to the following objects:
+    - __Jamf Pro Server Objects:__
     - __Categories__
     - __Dock Items__
     - __Computer Extension Attributes__
@@ -13,10 +14,13 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
     - __Scripts__
     - __Smart Computer Groups__
     - __Static Computer Groups__
+    - __Jamf Pro Server Settings:__
+    - __Cloud Distribution Point (only needs "Read")__
+
 1. Open AutoPkgr and go to the __Integrations__ tab.
 1. Click the __Install JamfUploader__ button. 
 1. Click on __Configure JamfUploader__.
-1. Enter your Jamf Pro URL, API username, and API password. Do not click __Connect__, this is deprecated and no longer required. 
+1. Enter your Jamf Pro URL, API username, and API password. Do not click __Connect__, as this is deprecated and is not required for JamfUploader. If you click it and receive an authentication error, please feel free to ignore it. You _**do not**_ need to enable basic authentication in Jamf Pro in order to use AutoPkgr with JamfUpoader.
 1. For Jamf Cloud, add the CDP distribution point. If using a local distribution point, enter the read/write password for each distribution point.
 1. Click __Save and Close__.
 You'll also want to make sure you have a few `.jamf` recipes selected. AutoPkgr will automatically add the "official" [grahampugh-recipes](https://github.com/autopkg/grahampugh-recipes) repo so you'll have a few to choose from right away.
