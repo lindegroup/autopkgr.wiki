@@ -20,19 +20,19 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
 1. Open AutoPkgr and go to the __Integrations__ tab.
 1. Click the __Install JamfUploader__ button. 
 1. Click on __Configure JamfUploader__.
-1. Enter your Jamf Pro URL, API username, and API password. Do not click __Connect__, as this is deprecated and is not required for JamfUploader. If you click it and receive an authentication error, please feel free to ignore it. You _**do not**_ need to enable basic authentication in Jamf Pro in order to use AutoPkgr with JamfUpoader.
+1. Enter your Jamf Pro URL, API username, and API password. 
 1. For Jamf Cloud, add the CDP distribution point. If using a local distribution point, enter the read/write password for each distribution point.
-1. Click __Save and Close__.
+1. Click __Save and Close__. AutoPkgr 1.6.1 removes the Connect button from the integration as it is deprecated and no longer necessary. Simply select Save and Close to save your URL, credentials, and CDP to start autopkg-ing with JamfUploader!
+1. Friendly PSA for AutoPkgr and Jamf Pro v11.5 and above: You do not need to enable basic authentication in Jamf Pro in order for AutoPkgr to work with JamfUploader. In the JamfUploader Integration pane, just click **Save and Close**. JamfUploader still works with AutoPkgr in Jamf Pro v11.5 and above. This has been tested and still works as expected.
 You'll also want to make sure you have a few `.jamf` recipes selected. AutoPkgr will automatically add the "official" [grahampugh-recipes](https://github.com/autopkg/grahampugh-recipes) repo so you'll have a few to choose from right away.
 
 When a `.jamf` recipe runs, the package is uploaded to your distribution points. Due to the fact that JamfUploader is so modular, a `.jamf` recipe _may also do many other things_ such as update or create a Category, Dock Item, Computer Extension Attribute, Patch Management Software Title (update only), Patch Policy, Script, Smart Computer Group, Static Computer Group, and much more! The functionality depends entirely on the recipe you use, and which JamfUploader processors the recipe contains. 
 
 For more information about JamfUploader processors, please review the [JamfUploader Wiki](https://github.com/grahampugh/jamf-upload/wiki).
 
-### Added
+### Templates
 
-- AutoPkgr 1.6 adds integration for the great [JamfUploader](https://github.com/grahampugh/jamf-upload) by [@grahampugh](https://https://github.com/grahampugh).
-- AutoPkgr 1.6 adds new notification templates for JamfUploader processors with Slack, Teams, Google Chat, and email! If your recipe uses one of the following processors, AutoPkgr will notify you with the `summary_result` of each.
+- AutoPkgr has new notification templates for JamfUploader processors with Slack, Teams, Google Chat, and email! If your recipe uses one of the following processors, AutoPkgr will notify you with the `summary_result` of each.
   - jamfcategoryuploader
   - jamfcomputergroupuploader
   - jamfdockitemuploader
