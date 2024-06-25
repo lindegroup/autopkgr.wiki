@@ -15,7 +15,7 @@
     - [[AutoPkg 2.0 transition notes for AutoPkgr users]]
     - [[Git Settings]]
     - [[Munki]]
-    - [[Jamf Pro (JamfUploader)]]
+    - [[Jamf Pro]]
     - [[JSSImporter (deprecated)]]
     - [[SimpleMDM]]
     - [[VirusTotalAnalyzer]]
