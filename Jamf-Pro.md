@@ -23,7 +23,7 @@ To configure AutoPkgr to into Jamf Pro with [JamfUploader](https://github.com/gr
 1. Enter your Jamf Pro URL, API username, and API password. 
 1. For Jamf Cloud, add the CDP distribution point. If using a local distribution point, enter the read/write password for each distribution point.
 1. Click __Save and Close__. AutoPkgr 1.6.1 removes the Connect button from the integration as it is deprecated and no longer necessary. Simply select Save and Close to save your URL, credentials, and CDP to start autopkg-ing with JamfUploader!
-1. Friendly PSA for AutoPkgr and Jamf Pro v11.5 and above: You do not need to enable basic authentication in Jamf Pro in order for AutoPkgr to work with JamfUploader. In the JamfUploader Integration pane, just click **Save and Close**. JamfUploader still works with AutoPkgr in Jamf Pro v11.5 and above. This has been tested and still works as expected.
+1. **Friendly PSA for AutoPkgr and Jamf Pro v11.5 and above:** You do not need to enable basic authentication in Jamf Pro in order for AutoPkgr to work with JamfUploader. In the JamfUploader Integration pane, just click **Save and Close**. JamfUploader still works with AutoPkgr in Jamf Pro v11.5 and above. This has been tested and still works as expected.
 1. If you have SSO configured with an IdP in Jamf Pro, and you are prompted to redirect to an IdP-suggested redirect URL, simply select **Ignore**. Even if you have SSO configured in Jamf Pro, all you need is your base Jamf Pro URL, e.g. `https://*.jamfcloud.com`. 
 
 You'll also want to make sure you have a few `.jamf` recipes selected. AutoPkgr will automatically add the "official" [grahampugh-recipes](https://github.com/autopkg/grahampugh-recipes) repo so you'll have a few to choose from right away.
