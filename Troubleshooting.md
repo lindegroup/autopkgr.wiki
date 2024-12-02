@@ -1,5 +1,9 @@
 ## Step 1: Check for simple errors
 
+- __Blank screen on launch__
+
+    If AutoPkgr launches and the window appears blank, check that you have installed [AutoPkg](https://github.com/autopkg/autopkg/releases/latest) first. AutoPkgr requires AutoPkg to be installed first on macOS 12.3 and higher.
+
 - __Missing parent recipes__
 
     If the recipe you're trying to run has a ⚠️ icon next to it, the most likely problem is that its parent recipe is missing.
