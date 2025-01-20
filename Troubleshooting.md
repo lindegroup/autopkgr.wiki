@@ -16,6 +16,10 @@
 
     You don't need to add the parent recipe itself to your list, but you _do_ need to make sure that the repository that the parent recipe belongs to is checked in the repo list.
 
+- __Missing yaml recipes__
+
+    AutoPkg 2.3+ supports recipes in yaml format, but **AutoPkgr does not support or display yaml recipes**. We recommend creating plist-formatted overrides using the `autopkg make-override` command for any yaml recipes you wish to run. Those plist overrides will appear in AutoPkgr at next launch.
+
 - __Missing or invalid recipe trust info__
 
     Since AutoPkg 1.0, you may be seeing warnings like this appear in your notifications:
