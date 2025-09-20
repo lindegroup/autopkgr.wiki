@@ -1,3 +1,6 @@
+> [!NOTE]
+> GitHub code search (which AutoPkg and AutoPkgr's built-in search relies upon) has not been reliable for recipe searches for many years. Please consider searching for recipes at https://autopkgweb.com instead of in AutoPkgr.
+
 For certain search results, you may find that there are multiple recipes with the same name, and you're not sure which one to choose. The best way to select which recipe you want to use is to read and understand the contents of the recipe, and use whichever one best matches your needs.
 
 However, here's a shorthand guide for selecting recipes. Follow this advice at your own risk:
