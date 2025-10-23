@@ -95,7 +95,7 @@ If you prefer to view the log output in Terminal instead of Console, you could u
 
     tail -f /var/log/system.log | grep "AutoPkgr"
 
-Or this command in macOS 10.12:
+Or this command in macOS 10.12 or higher:
 
     log stream --style syslog --process "AutoPkgr" --type log
 
