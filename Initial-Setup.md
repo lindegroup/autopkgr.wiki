@@ -1,8 +1,8 @@
 ## Requirements
 
-AutoPkgr requires macOS 10.13 or higher. If you plan on integrating with Munki, Jamf Pro, SimpleMDM, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
+AutoPkgr requires macOS 11 or higher. If you plan on integrating with Munki, Jamf Pro, SimpleMDM, or other tools, additional requirements may apply. (See the [Integrations](#integrations) section for details.)
 
-AutoPkgr on macOS 12.3+ also requires AutoPkg to be installed first. You can get the latest AutoPkg release [here](https://github.com/autopkg/autopkg/releases/latest).
+AutoPkgr on macOS no longer requires AutoPkg to be installed first. However, you can get the latest AutoPkg release [here](https://github.com/autopkg/autopkg/releases/latest).
 
 If you plan to use AutoPkgr's scheduling and notification features, we recommend choosing a Mac that is always on and remotely accessible.
 
@@ -15,10 +15,15 @@ If you plan to use AutoPkgr's scheduling and notification features, we recommend
 
 1.  Launch the AutoPkgr app.
 1.  On first launch, you'll see the configuration window:
-    ![Install](https://github.com/lindegroup/autopkgr/raw/master/doc-images/config_tab1.png)
-    If you see a blank window instead, you must manually install AutoPkg. Download the latest installer from the [AutoPkg releases page](https://github.com/autopkg/autopkg/releases) and install the package.
+
+<img width="769" height="622" alt="Screenshot 2026-06-04 at 2 50 50 PM" src="https://github.com/user-attachments/assets/6f27fc01-e2ac-4421-b276-5c8c1a562c47" />
+
+1. If you see a blank window instead, you must manually install AutoPkg. Download the latest installer from the [AutoPkg releases page](https://github.com/autopkg/autopkg/releases) and install the package.
 1.  Click the button to __Update AutoPkg__ if the current version is not already installed.
 1.  Click the button to __Install Git__ if it's not already installed.
+1.  If you go to another tab before installing AutoPkg and Git, you will see a message to install them.
+
+<img width="769" height="622" alt="Screenshot 2026-06-04 at 2 51 42 PM" src="https://github.com/user-attachments/assets/629d08e6-c8cd-466b-9889-b1619a3e2638" />
 
 __NOTE__: AutoPkgr installs the latest release of Git packaged from [timcharper/git_osx_installer](https://github.com/timcharper/git_osx_installer/releases/latest). However, you can instead choose to install a newer version of Git using an alternate method (e.g. [Homebrew](http://brew.sh/)). AutoPkgr will use your pre-installed Git, if one is present.
 
