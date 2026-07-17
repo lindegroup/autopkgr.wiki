@@ -2,7 +2,8 @@ In order for AutoPkg runs to happen automatically, use AutoPkgr to set a schedul
 
 1.  Switch to the __Schedule__ tab.
 
-    ![Schedule](https://github.com/lindegroup/autopkgr/raw/master/doc-images/config_tab3.png)
+<img width="769" height="622" alt="Screenshot 2026-06-04 at 3 07 53 PM" src="https://github.com/user-attachments/assets/780b5bf0-fb37-4c33-a97b-ad7825682b90" />
+
 
 1.  Set the schedule for automatically running recipes. Many people like to set this for once per day.
 
@@ -12,7 +13,7 @@ In order for AutoPkg runs to happen automatically, use AutoPkgr to set a schedul
 
 1.  Switch to the __Notifications__ tab.
 
-    ![Notifications](https://github.com/lindegroup/autopkgr/raw/master/doc-images/config_tab4.png)
+<img width="769" height="622" alt="Screenshot 2026-06-04 at 3 07 51 PM" src="https://github.com/user-attachments/assets/dee3b064-85d7-42c1-b0af-31eaa0caf0b3" />
 
 1.  Configure email, Slack, Teams, Google Chat, or HipChat notifications as desired.
 
