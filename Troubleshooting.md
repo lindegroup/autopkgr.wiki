@@ -2,7 +2,7 @@
 
 - __Blank screen on launch__
 
-    If AutoPkgr launches and the window appears blank, check that you have installed [AutoPkg](https://github.com/autopkg/autopkg/releases/latest) first. AutoPkgr requires AutoPkg to be installed first on macOS 12.3 and higher.
+    If AutoPkgr launches and the window appears blank, check that you have installed [AutoPkg](https://github.com/autopkg/autopkg/releases/latest) first. AutoPkgr requires macOS 11.0 and higher.
 
 - __Missing parent recipes__
 
@@ -18,7 +18,7 @@
 
 - __Missing yaml recipes__
 
-    AutoPkg 2.3+ supports recipes in yaml format, but **AutoPkgr does not support or display yaml recipes**. We recommend creating plist-formatted overrides using the `autopkg make-override` command for any yaml recipes you wish to run. Those plist overrides will appear in AutoPkgr at next launch.
+    AutoPkg 2.3+ supports recipes in yaml format. We recommend creating plist-formatted overrides using the `autopkg make-override` command for any yaml recipes you wish to run. Those plist overrides will appear in AutoPkgr at next launch.
 
 - __Missing or invalid recipe trust info__
 
